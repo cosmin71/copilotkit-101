@@ -1,0 +1,42 @@
+.assistantMessageWrapper {
+  background: #fff;
+  border-radius: 8px 8px 8px 0;
+  border: 0.5px solid rgba(0, 0, 0, 0.2);
+  margin-bottom: 12px;
+  max-width: calc(100% - 20px);
+}
+
+.assistantMessageContent {
+  padding: 14px;
+}
+
+.footerContainer {
+  width: 100%;
+  background: #f7f7f780;
+  padding: 6px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  border-top: 0.5px solid rgba(0, 0, 0, 0.2);
+}
+
+.answerDisclaimer {
+  display: flex;
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 20px;
+}
+
+.answerFeedback {
+  display: flex;
+  flex-flow: row;
+  width: auto;
+  height: auto;
+  box-sizing: border-box;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
